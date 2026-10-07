@@ -1,0 +1,16 @@
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\bin\x64\Debug\net8.0-windows\DecodPro.exe
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\bin\x64\Debug\net8.0-windows\DecodPro.deps.json
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\bin\x64\Debug\net8.0-windows\DecodPro.runtimeconfig.json
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\bin\x64\Debug\net8.0-windows\DecodPro.dll
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\bin\x64\Debug\net8.0-windows\DecodPro.pdb
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.MainForm.resources
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.csproj.GenerateResource.cache
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.AssemblyInfoInputs.cache
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.AssemblyInfo.cs
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.csproj.CoreCompileInputs.cache
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.dll
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\refint\DecodPro.dll
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.pdb
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.genruntimeconfig.cache
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\ref\DecodPro.dll

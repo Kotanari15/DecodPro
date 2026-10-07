@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DecodPro", "DecodPro\DecodPro.csproj", "{07539F50-BF09-43EF-8C1F-19CB0CD3E997}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Debug|x64.ActiveCfg = Debug|x64
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Debug|x64.Build.0 = Debug|x64
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Release|x64.ActiveCfg = Release|x64
+		{07539F50-BF09-43EF-8C1F-19CB0CD3E997}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1ABB7F78-735B-47EF-8F56-3FF0D6CC05C9}
+	EndGlobalSection
+EndGlobal
