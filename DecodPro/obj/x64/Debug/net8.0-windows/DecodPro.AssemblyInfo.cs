@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DecodPro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8248e79f9b448b0c7cf92572cf4fe939428a11f")]
 [assembly: System.Reflection.AssemblyProductAttribute("DecodPro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DecodPro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

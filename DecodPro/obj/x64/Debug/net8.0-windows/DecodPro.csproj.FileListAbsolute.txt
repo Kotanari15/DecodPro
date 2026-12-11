@@ -14,3 +14,4 @@ C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\refin
 C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.pdb
 C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.genruntimeconfig.cache
 C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\ref\DecodPro.dll
+C:\Users\Dihan\source\repos\DecodPro\DecodPro\obj\x64\Debug\net8.0-windows\DecodPro.sourcelink.json
